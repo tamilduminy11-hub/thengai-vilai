@@ -3411,6 +3411,13 @@
    "raw": 22000.0,
    "raw_unit": "quintal",
    "updated": "2026-12-08T16:03+05:30"
+  },
+  "2026-12-08": {
+   "first_seen": "2026-12-09T16:14+05:30",
+   "per_kg": 220.0,
+   "raw": 22000.0,
+   "raw_unit": "quintal",
+   "updated": "2026-12-09T16:14+05:30"
   }
  },
  "cdb.ball_copra.tiptur": {
@@ -6339,6 +6346,13 @@
    "raw": 30600.0,
    "raw_unit": "quintal",
    "updated": "2026-12-08T16:03+05:30"
+  },
+  "2026-12-08": {
+   "first_seen": "2026-12-09T16:14+05:30",
+   "per_kg": 306.0,
+   "raw": 30600.0,
+   "raw_unit": "quintal",
+   "updated": "2026-12-09T16:14+05:30"
   }
  },
  "cdb.charcoal.arisikere": {
@@ -9267,6 +9281,13 @@
    "raw": 65000.0,
    "raw_unit": "tonne",
    "updated": "2026-12-08T16:03+05:30"
+  },
+  "2026-12-08": {
+   "first_seen": "2026-12-09T16:14+05:30",
+   "per_kg": 65.0,
+   "raw": 65000.0,
+   "raw_unit": "tonne",
+   "updated": "2026-12-09T16:14+05:30"
   }
  },
  "cdb.charcoal.kangayam": {
@@ -12195,6 +12216,13 @@
    "raw": 70000.0,
    "raw_unit": "tonne",
    "updated": "2026-12-08T16:03+05:30"
+  },
+  "2026-12-08": {
+   "first_seen": "2026-12-09T16:14+05:30",
+   "per_kg": 70.0,
+   "raw": 70000.0,
+   "raw_unit": "tonne",
+   "updated": "2026-12-09T16:14+05:30"
   }
  },
  "cdb.charcoal.kangayam_mkt": {
@@ -19607,6 +19635,13 @@
    "raw": 70000.0,
    "raw_unit": "tonne",
    "updated": "2026-12-08T16:03+05:30"
+  },
+  "2026-12-08": {
+   "first_seen": "2026-12-09T16:14+05:30",
+   "per_kg": 70.0,
+   "raw": 70000.0,
+   "raw_unit": "tonne",
+   "updated": "2026-12-09T16:14+05:30"
   }
  },
  "cdb.charcoal.tiptur": {
@@ -31764,6 +31799,13 @@
    "raw": 47000.0,
    "raw_unit": "tonne",
    "updated": "2026-12-08T16:03+05:30"
+  },
+  "2026-12-08": {
+   "first_seen": "2026-12-09T16:14+05:30",
+   "per_kg": 46.0,
+   "raw": 46000.0,
+   "raw_unit": "tonne",
+   "updated": "2026-12-09T16:14+05:30"
   }
  },
  "cdb.coconut_green.coimbatore": {
@@ -34692,6 +34734,13 @@
    "raw": 44000.0,
    "raw_unit": "tonne",
    "updated": "2026-12-08T16:03+05:30"
+  },
+  "2026-12-08": {
+   "first_seen": "2026-12-09T16:14+05:30",
+   "per_kg": 43.0,
+   "raw": 43000.0,
+   "raw_unit": "tonne",
+   "updated": "2026-12-09T16:14+05:30"
   }
  },
  "cdb.coconut_green.kangayam_mkt": {
@@ -44346,6 +44395,13 @@
    "raw": 45000.0,
    "raw_unit": "tonne",
    "updated": "2026-12-08T16:03+05:30"
+  },
+  "2026-12-08": {
+   "first_seen": "2026-12-09T16:14+05:30",
+   "per_kg": 44.0,
+   "raw": 44000.0,
+   "raw_unit": "tonne",
+   "updated": "2026-12-09T16:14+05:30"
   }
  },
  "cdb.coconut_oil.kangayam": {
@@ -47274,6 +47330,13 @@
    "raw": 20000.0,
    "raw_unit": "quintal",
    "updated": "2026-12-08T16:03+05:30"
+  },
+  "2026-12-08": {
+   "first_seen": "2026-12-09T16:14+05:30",
+   "per_kg": 200.0,
+   "raw": 20000.0,
+   "raw_unit": "quintal",
+   "updated": "2026-12-09T16:14+05:30"
   }
  },
  "cdb.coconut_oil.kochi": {
@@ -50202,6 +50265,13 @@
    "raw": 24300.0,
    "raw_unit": "quintal",
    "updated": "2026-12-08T16:03+05:30"
+  },
+  "2026-12-08": {
+   "first_seen": "2026-12-09T16:14+05:30",
+   "per_kg": 242.0,
+   "raw": 24200.0,
+   "raw_unit": "quintal",
+   "updated": "2026-12-09T16:14+05:30"
   }
  },
  "cdb.coconut_oil.kozhikode": {
@@ -53130,6 +53200,13 @@
    "raw": 26400.0,
    "raw_unit": "quintal",
    "updated": "2026-12-08T16:03+05:30"
+  },
+  "2026-12-08": {
+   "first_seen": "2026-12-09T16:14+05:30",
+   "per_kg": 265.0,
+   "raw": 26500.0,
+   "raw_unit": "quintal",
+   "updated": "2026-12-09T16:14+05:30"
   }
  },
  "cdb.desiccated_coconut.kangayam": {
@@ -56058,6 +56135,13 @@
    "raw": 20300.0,
    "raw_unit": "quintal",
    "updated": "2026-12-08T16:03+05:30"
+  },
+  "2026-12-08": {
+   "first_seen": "2026-12-09T16:14+05:30",
+   "per_kg": 203.0,
+   "raw": 20300.0,
+   "raw_unit": "quintal",
+   "updated": "2026-12-09T16:14+05:30"
   }
  },
  "cdb.desiccated_coconut.tiptur": {
@@ -58986,6 +59070,13 @@
    "raw": 19200.0,
    "raw_unit": "quintal",
    "updated": "2026-12-08T16:03+05:30"
+  },
+  "2026-12-08": {
+   "first_seen": "2026-12-09T16:14+05:30",
+   "per_kg": 192.0,
+   "raw": 19200.0,
+   "raw_unit": "quintal",
+   "updated": "2026-12-09T16:14+05:30"
   }
  },
  "cdb.husk_black.pollachi": {
@@ -66398,6 +66489,13 @@
    "raw": 14300.0,
    "raw_unit": "quintal",
    "updated": "2026-12-08T16:03+05:30"
+  },
+  "2026-12-08": {
+   "first_seen": "2026-12-09T16:14+05:30",
+   "per_kg": 142.0,
+   "raw": 14200.0,
+   "raw_unit": "quintal",
+   "updated": "2026-12-09T16:14+05:30"
   }
  },
  "cdb.milling_copra.kangayam_mkt": {
@@ -71568,6 +71666,13 @@
    "raw": 15100.0,
    "raw_unit": "quintal",
    "updated": "2026-12-08T16:03+05:30"
+  },
+  "2026-12-08": {
+   "first_seen": "2026-12-09T16:14+05:30",
+   "per_kg": 150.0,
+   "raw": 15000.0,
+   "raw_unit": "quintal",
+   "updated": "2026-12-09T16:14+05:30"
   }
  },
  "cdb.milling_copra.kozhikode": {
@@ -74496,6 +74601,13 @@
    "raw": 15600.0,
    "raw_unit": "quintal",
    "updated": "2026-12-08T16:03+05:30"
+  },
+  "2026-12-08": {
+   "first_seen": "2026-12-09T16:14+05:30",
+   "per_kg": 155.0,
+   "raw": 15500.0,
+   "raw_unit": "quintal",
+   "updated": "2026-12-09T16:14+05:30"
   }
  },
  "cdb.milling_copra.negamam": {

@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T21:23+05:30",
+ "generated": "2026-12-11T13:28+05:30",
  "items": [
   {
    "id": "agm.coconut.kerala",
@@ -85,11 +85,11 @@
    "market": "kozhikode",
    "market_en": "Kozhikode",
    "market_ta": "கோழிக்கோடு",
-   "date": "2026-12-09",
-   "per_kg": 220.0,
-   "first_seen": "2026-12-10T21:23+05:30",
-   "change_per_kg": 0.0,
-   "prev_date": "2026-12-08"
+   "date": "2026-12-10",
+   "per_kg": 210.0,
+   "first_seen": "2026-12-11T13:28+05:30",
+   "change_per_kg": -10.0,
+   "prev_date": "2026-12-09"
   },
   {
    "id": "cdb.ball_copra.tiptur",
@@ -100,11 +100,11 @@
    "market": "tiptur",
    "market_en": "Tiptur",
    "market_ta": "திப்தூர்",
-   "date": "2026-12-09",
-   "per_kg": 306.0,
-   "first_seen": "2026-12-10T21:23+05:30",
-   "change_per_kg": 0.0,
-   "prev_date": "2026-12-08"
+   "date": "2026-12-10",
+   "per_kg": 297.18,
+   "first_seen": "2026-12-11T13:28+05:30",
+   "change_per_kg": -8.82,
+   "prev_date": "2026-12-09"
   },
   {
    "id": "cdb.charcoal.arisikere",
@@ -115,11 +115,11 @@
    "market": "arisikere",
    "market_en": "Arisikere",
    "market_ta": "அரசிகெரே",
-   "date": "2026-12-09",
-   "per_kg": 66.0,
-   "first_seen": "2026-12-10T21:23+05:30",
-   "change_per_kg": 1.0,
-   "prev_date": "2026-12-08"
+   "date": "2026-12-10",
+   "per_kg": 68.0,
+   "first_seen": "2026-12-11T13:28+05:30",
+   "change_per_kg": 2.0,
+   "prev_date": "2026-12-09"
   },
   {
    "id": "cdb.charcoal.kangayam",
@@ -130,11 +130,11 @@
    "market": "kangayam",
    "market_en": "Kangayam",
    "market_ta": "காங்கேயம்",
-   "date": "2026-12-09",
+   "date": "2026-12-10",
    "per_kg": 70.0,
-   "first_seen": "2026-12-10T21:23+05:30",
+   "first_seen": "2026-12-11T13:28+05:30",
    "change_per_kg": 0.0,
-   "prev_date": "2026-12-08"
+   "prev_date": "2026-12-09"
   },
   {
    "id": "cdb.charcoal.kangayam_mkt",
@@ -175,11 +175,11 @@
    "market": "pollachi_mkt",
    "market_en": "Pollachi (market)",
    "market_ta": "பொள்ளாச்சி (சந்தை)",
-   "date": "2026-12-09",
+   "date": "2026-12-10",
    "per_kg": 70.0,
-   "first_seen": "2026-12-10T21:23+05:30",
+   "first_seen": "2026-12-11T13:28+05:30",
    "change_per_kg": 0.0,
-   "prev_date": "2026-12-08"
+   "prev_date": "2026-12-09"
   },
   {
    "id": "cdb.charcoal.tiptur",
@@ -265,11 +265,11 @@
    "market": "pollachi_mkt",
    "market_en": "Pollachi (market)",
    "market_ta": "பொள்ளாச்சி (சந்தை)",
-   "date": "2026-12-09",
+   "date": "2026-12-10",
    "per_kg": 46.0,
-   "first_seen": "2026-12-10T21:23+05:30",
+   "first_seen": "2026-12-11T13:28+05:30",
    "change_per_kg": 0.0,
-   "prev_date": "2026-12-08"
+   "prev_date": "2026-12-09"
   },
   {
    "id": "cdb.coconut_green.coimbatore",
@@ -280,11 +280,11 @@
    "market": "coimbatore",
    "market_en": "Coimbatore",
    "market_ta": "கோயம்புத்தூர்",
-   "date": "2026-12-09",
+   "date": "2026-12-10",
    "per_kg": 43.0,
-   "first_seen": "2026-12-10T21:23+05:30",
+   "first_seen": "2026-12-11T13:28+05:30",
    "change_per_kg": 0.0,
-   "prev_date": "2026-12-08"
+   "prev_date": "2026-12-09"
   },
   {
    "id": "cdb.coconut_green.kangayam_mkt",
@@ -340,11 +340,11 @@
    "market": "pollachi_mkt",
    "market_en": "Pollachi (market)",
    "market_ta": "பொள்ளாச்சி (சந்தை)",
-   "date": "2026-12-09",
+   "date": "2026-12-10",
    "per_kg": 44.0,
-   "first_seen": "2026-12-10T21:23+05:30",
+   "first_seen": "2026-12-11T13:28+05:30",
    "change_per_kg": 0.0,
-   "prev_date": "2026-12-08"
+   "prev_date": "2026-12-09"
   },
   {
    "id": "cdb.coconut_oil.kangayam",
@@ -355,11 +355,11 @@
    "market": "kangayam",
    "market_en": "Kangayam",
    "market_ta": "காங்கேயம்",
-   "date": "2026-12-09",
+   "date": "2026-12-10",
    "per_kg": 200.0,
-   "first_seen": "2026-12-10T21:23+05:30",
+   "first_seen": "2026-12-11T13:28+05:30",
    "change_per_kg": 0.0,
-   "prev_date": "2026-12-08"
+   "prev_date": "2026-12-09"
   },
   {
    "id": "cdb.coconut_oil.kochi",
@@ -370,11 +370,11 @@
    "market": "kochi",
    "market_en": "Kochi",
    "market_ta": "கொச்சி",
-   "date": "2026-12-09",
-   "per_kg": 240.0,
-   "first_seen": "2026-12-10T21:23+05:30",
-   "change_per_kg": -2.0,
-   "prev_date": "2026-12-08"
+   "date": "2026-12-10",
+   "per_kg": 239.0,
+   "first_seen": "2026-12-11T13:28+05:30",
+   "change_per_kg": -1.0,
+   "prev_date": "2026-12-09"
   },
   {
    "id": "cdb.coconut_oil.kozhikode",
@@ -385,11 +385,11 @@
    "market": "kozhikode",
    "market_en": "Kozhikode",
    "market_ta": "கோழிக்கோடு",
-   "date": "2026-12-09",
-   "per_kg": 261.0,
-   "first_seen": "2026-12-10T21:23+05:30",
-   "change_per_kg": -4.0,
-   "prev_date": "2026-12-08"
+   "date": "2026-12-10",
+   "per_kg": 260.0,
+   "first_seen": "2026-12-11T13:28+05:30",
+   "change_per_kg": -1.0,
+   "prev_date": "2026-12-09"
   },
   {
    "id": "cdb.desiccated_coconut.kangayam",
@@ -400,11 +400,11 @@
    "market": "kangayam",
    "market_en": "Kangayam",
    "market_ta": "காங்கேயம்",
-   "date": "2026-12-09",
-   "per_kg": 203.0,
-   "first_seen": "2026-12-10T21:23+05:30",
-   "change_per_kg": 0.0,
-   "prev_date": "2026-12-08"
+   "date": "2026-12-10",
+   "per_kg": 201.0,
+   "first_seen": "2026-12-11T13:28+05:30",
+   "change_per_kg": -2.0,
+   "prev_date": "2026-12-09"
   },
   {
    "id": "cdb.desiccated_coconut.tiptur",
@@ -415,11 +415,11 @@
    "market": "tiptur",
    "market_en": "Tiptur",
    "market_ta": "திப்தூர்",
-   "date": "2026-12-09",
+   "date": "2026-12-10",
    "per_kg": 190.0,
-   "first_seen": "2026-12-10T21:23+05:30",
-   "change_per_kg": -2.0,
-   "prev_date": "2026-12-08"
+   "first_seen": "2026-12-11T13:28+05:30",
+   "change_per_kg": 0.0,
+   "prev_date": "2026-12-09"
   },
   {
    "id": "cdb.husk_black.pollachi",
@@ -460,11 +460,11 @@
    "market": "kangayam",
    "market_en": "Kangayam",
    "market_ta": "காங்கேயம்",
-   "date": "2026-12-09",
+   "date": "2026-12-10",
    "per_kg": 141.0,
-   "first_seen": "2026-12-10T21:23+05:30",
-   "change_per_kg": -1.0,
-   "prev_date": "2026-12-08"
+   "first_seen": "2026-12-11T13:28+05:30",
+   "change_per_kg": 0.0,
+   "prev_date": "2026-12-09"
   },
   {
    "id": "cdb.milling_copra.kangayam_mkt",
@@ -490,11 +490,11 @@
    "market": "kochi",
    "market_en": "Kochi",
    "market_ta": "கொச்சி",
-   "date": "2026-12-09",
-   "per_kg": 149.0,
-   "first_seen": "2026-12-10T21:23+05:30",
+   "date": "2026-12-10",
+   "per_kg": 148.0,
+   "first_seen": "2026-12-11T13:28+05:30",
    "change_per_kg": -1.0,
-   "prev_date": "2026-12-08"
+   "prev_date": "2026-12-09"
   },
   {
    "id": "cdb.milling_copra.kozhikode",
@@ -505,11 +505,11 @@
    "market": "kozhikode",
    "market_en": "Kozhikode",
    "market_ta": "கோழிக்கோடு",
-   "date": "2026-12-09",
-   "per_kg": 154.0,
-   "first_seen": "2026-12-10T21:23+05:30",
+   "date": "2026-12-10",
+   "per_kg": 153.0,
+   "first_seen": "2026-12-11T13:28+05:30",
    "change_per_kg": -1.0,
-   "prev_date": "2026-12-08"
+   "prev_date": "2026-12-09"
   },
   {
    "id": "cdb.milling_copra.negamam",
